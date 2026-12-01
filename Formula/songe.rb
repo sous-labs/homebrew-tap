@@ -4,9 +4,9 @@ class Songe < Formula
   desc "Local hindsight distillation for a model that sleeps"
   homepage "https://github.com/sous-labs/songe"
   # The release updater verifies the CLI wheel and pins all dependency wheels.
-  url "https://files.pythonhosted.org/packages/9e/8e/f92aa9441c2a7b69bfdc7f9f02d8c617a8d1f878896e902c1209df225052/songe-0.1.0a16-py3-none-any.whl", using: :nounzip
-  version "0.1.0a16"
-  sha256 "8391eb9f11c475c53d2db4e8bb41edec8ddc260f8fdbca9d0bc8630a818a2fb1"
+  url "https://files.pythonhosted.org/packages/5b/78/14a2310c75b37658c45eec1c5ebab679b9440f4f1305b6278c88f7d7a369/songe-0.1.0a17-py3-none-any.whl", using: :nounzip
+  version "0.1.0a17"
+  sha256 "d7f2f40add429eebb4bcf97ec28e31952139ed8948970758fcded817d2d449f7"
 
   depends_on "python@3.12"
   depends_on macos: :sonoma
@@ -225,13 +225,13 @@ class Songe < Formula
       end
 
       resource "httpcore2" do
-        url "https://files.pythonhosted.org/packages/2a/e8/009c347feac27f8960605aa98d55ed263b5870dd4fd80b82fd1d00d5716c/httpcore2-2.16.2-py3-none-any.whl", using: :nounzip
-        sha256 "16051ae2a42f776007543f32de9349a317b23d2cbb4e1456b4bac0e88b87419a"
+        url "https://files.pythonhosted.org/packages/ec/0b/617a09b1d9c80717d1ab0c48184504504fa39ec784ee070b0f4aa2107f0a/httpcore2-2.17.0-py3-none-any.whl", using: :nounzip
+        sha256 "72e3674317e5d6bdfc4ca5ea52e4b05302b0b185f95eecfb7dd9399230c51a6f"
       end
 
       resource "httpx2" do
-        url "https://files.pythonhosted.org/packages/77/de/8c4306a3d6aa2495111986addf33a9e561eff4c47552e4c4b9251160d0ad/httpx2-2.16.2-py3-none-any.whl", using: :nounzip
-        sha256 "f05c13aade4c45dbf1c9060647a1058f0acad62398fad96e741269edb33d46f5"
+        url "https://files.pythonhosted.org/packages/a6/3c/6112b7c372a84a332db85f208ba31fccf9287d6ca67d6107c454e00ba4f3/httpx2-2.17.0-py3-none-any.whl", using: :nounzip
+        sha256 "4345a932391496a082b65929f72260dbc9ce5cd2d21bcb28d00f0569935a6eb1"
       end
 
       resource "huggingface-hub" do
@@ -300,8 +300,8 @@ class Songe < Formula
       end
 
       resource "regex" do
-        url "https://files.pythonhosted.org/packages/41/81/b47cbd606647371eeb6c05bf7eb4e39badcf29450bea9deb6ca2b17807fb/regex-2026.11.25-cp312-cp312-macosx_11_0_arm64.whl", using: :nounzip
-        sha256 "544c87eb49bdef2069561c678ad7ed81998a4f026f9349db9e1cd09dfbb2968f"
+        url "https://files.pythonhosted.org/packages/b8/d2/cb1754d6eb5840a268893eedcf0b3bf5ca58bb38ed75874806db2b81f199/regex-2026.11.30-cp312-cp312-macosx_11_0_arm64.whl", using: :nounzip
+        sha256 "ad15e88f5be52ac74456b194ba50a51c0c5eb1368334bebe192f9e6f5ff87a85"
       end
 
       resource "rpds-py" do
